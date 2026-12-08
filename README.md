@@ -47,8 +47,17 @@ A low-latency, multi-source copy-trading engine for Hyperliquid.
 为 Hyperliquid 打造的低延迟多源跟单引擎。
 
 <a href="https://github.com/yutianjiang39/Multisource_HL_Copy">
-  <img src="assets/multisource-hl-copy-overview.png" width="100%" alt="Multisource HL Copy overview: source wallets send order and fill events to the Rust execution engine (order lifecycle mirroring, position following, persistent state) under a Python control plane; the engine places, modifies and cancels orders on Hyperliquid and receives its own updates; a risk guard can pause, cancel or flatten; alerts and periodic reports. Up to 8 targets in parallel, 150/s signal bursts, local submit p99 23 ms (p50 14 ms). 系统概览：来源钱包、Rust 执行引擎、Python 控制面、Hyperliquid、确定性风控与周期报告；最多 8 个目标、信号脉冲 150 次/秒、本地提交 p99 23 ms（p50 14 ms）。" />
+  <img src="assets/multisource-hl-copy-overview-en.png" width="100%" alt="Multisource HL Copy overview (English): Ultra-Low-Latency Multi-Source Engine for Hyperliquid. Multi-source ingestion (16+ parallel source wallets with per-asset ownership and dual-feed redundant streams) feeds the Rust Zero-GIL Execution Core (unified position trunk & per-asset mutex gate, order lifecycle mirror, protected IOC taker, continuous catchup, residual sweeper, resident account runtime, write-ahead SQLite state) under a Python Control Plane (headless CLI, zero-downtime hot retune, live source switch, multi-version rollout); interacts with Hyperliquid Exchange; guarded by Dual-Layer Risk Guard (in-core trailing NAV stop and independent external watchdog) and Observability & Incident Blackbox. 16+ parallel source wallets, < 5 ms core dispatch latency, 500+/s peak signal throughput, 0 ms hot-retune downtime." />
 </a>
+
+<details>
+<summary><h4>🌐 中文版展示图（点击展开）</h4></summary>
+
+<a href="https://github.com/yutianjiang39/Multisource_HL_Copy">
+  <img src="assets/multisource-hl-copy-overview-zh.png" width="100%" alt="Multisource HL Copy 概览（中文版）：Hyperliquid 超低延迟多源跟单执行引擎。多源信号接入（16+ 并行多源追踪、按币归属锁定、双路冗余行情/提交流）进入 Rust 执行内核（无 GIL Tokio 异步引擎、统一仓位主干道与每币互斥门控、委托全生命周期镜像、保护型吃单开/减仓、持续目标补仓引擎、自动残仓清理、常驻账户内核、先落盘后发单 WAL），由 Python 控制面负责无面板 CLI、运行中热调参、在线无缝切源与多版本隔离发布；对接 Hyperliquid 主网，配备双层确定性风控（内核毫秒级移动止损与独立守护进程审计）及全链路观测与黑匣子。16+ 并行多源追踪、< 5 ms 内核热路径分发、500+/s 峰值信号吞吐、0 ms 热调参中断时长。" />
+</a>
+
+</details>
 
 <details>
 <summary><h4>🏗️ Architecture · 系统架构（点击展开）</h4></summary>
