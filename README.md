@@ -95,7 +95,7 @@ A low-latency, multi-source copy-trading engine for Hyperliquid.
 
 - **Quant & Trading · 交易量化** — [hyperliquid-rust-sdk #203](https://github.com/hyperliquid-dex/hyperliquid-rust-sdk/pull/203) · [hyperliquid-python-sdk #349](https://github.com/hyperliquid-dex/hyperliquid-python-sdk/pull/349) · [order_book_server #18](https://github.com/hyperliquid-dex/order_book_server/pull/18)
 - **Data & Storage · 数据与存储** — [arrow-rs #12529](https://github.com/apache/arrow-rs/pull/12529) · [arrow-rs-object-store #926](https://github.com/apache/arrow-rs-object-store/pull/926) · [delta-rs #5166](https://github.com/delta-io/delta-rs/pull/5166) · [clickhouse-rs #562](https://github.com/ClickHouse/clickhouse-rs/pull/562) · [pebble #6275](https://github.com/cockroachdb/pebble/pull/6275)
-- **AI & Agents · AI 与智能体** — [qdrant #11887](https://github.com/qdrant/qdrant/pull/11887) · [open_spiel #1687](https://github.com/google-deepmind/open_spiel/pull/1687)–[#1688](https://github.com/google-deepmind/open_spiel/pull/1688) · [NeMo Gym #6922](https://github.com/NVIDIA-NeMo/Gym/pull/6922) · [mcp-grafana #1788](https://github.com/grafana/mcp-grafana/pull/1788)
+- **AI & Agents · AI 与智能体** — [qdrant #11887](https://github.com/qdrant/qdrant/pull/11887) · [open_spiel #1687](https://github.com/google-deepmind/open_spiel/pull/1687)–[#1688](https://github.com/google-deepmind/open_spiel/pull/1688) · [NeMo Gym #6922](https://github.com/NVIDIA-NeMo/Gym/pull/6922) · [SkillSpector #1314](https://github.com/NVIDIA/SkillSpector/pull/1314) · [mcp-grafana #1788](https://github.com/grafana/mcp-grafana/pull/1788)
 
 <sub>[All pull requests](https://github.com/search?q=is%3Apr+author%3Ayutianjiang39+-user%3Ayutianjiang39&type=pullrequests) · 全部 PR（含其他已合并与在审项目）</sub>
 
