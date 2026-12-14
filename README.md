@@ -16,9 +16,9 @@
 
 ## 🧭 01 · Introduction · 简介
 
-I’m building [Multisource HL Copy](https://github.com/yutianjiang39/Multisource_HL_Copy), a low-latency engine that mirrors trades from multiple wallets on Hyperliquid. I also contribute to [NautilusTrader](https://github.com/nautechsystems/nautilus_trader), [duckdb-rs](https://github.com/duckdb/duckdb-rs), and [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare).
+Systems engineer focused on quantitative trading, AI tooling and data engineering infrastructure, working primarily in Rust, Python and Go. Active upstream contributor across trading frameworks, data engines and AI libraries — including [nautilus_trader](https://github.com/nautechsystems/nautilus_trader), [alpaca-py](https://github.com/alpacahq/alpaca-py), [pybotters](https://github.com/pybotters/pybotters), [duckdb-rs](https://github.com/duckdb/duckdb-rs) and [petl](https://github.com/petl-developers/petl). Currently building a low-latency multi-source copy-trading engine on Hyperliquid ([Multisource HL Copy](https://github.com/yutianjiang39/Multisource_HL_Copy)) and contributing correctness fixes across the open-source trading, AI and data stack.
 
-我正在为 Hyperliquid 开发低延迟多源跟单引擎 [Multisource HL Copy](https://github.com/yutianjiang39/Multisource_HL_Copy)。我也为 [NautilusTrader](https://github.com/nautechsystems/nautilus_trader)、[duckdb-rs](https://github.com/duckdb/duckdb-rs) 和 [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare) 贡献代码。
+专注于交易量化、AI 工具链与数据工程基础设施的系统工程师，主要技术栈为 Rust、Python 与 Go。活跃于交易框架、数据引擎及 AI 库的上游社区，持续向 [nautilus_trader](https://github.com/nautechsystems/nautilus_trader)、[alpaca-py](https://github.com/alpacahq/alpaca-py)、[pybotters](https://github.com/pybotters/pybotters)、[duckdb-rs](https://github.com/duckdb/duckdb-rs)、[petl](https://github.com/petl-developers/petl) 等项目贡献代码。目前主要推进 Hyperliquid 低延迟多源跟单引擎 [Multisource HL Copy](https://github.com/yutianjiang39/Multisource_HL_Copy)，以及交易、AI 与数据基础设施上游依赖库的正确性修复。
 
 <br>
 
