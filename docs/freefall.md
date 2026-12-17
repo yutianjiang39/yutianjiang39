@@ -1,8 +1,8 @@
-# Freefall · 11 fixes shipped upstream · 上游已采纳的 11 项修复
+# Freefall · 12 fixes shipped upstream · 上游已采纳的 12 项修复
 
-[Freefall](https://github.com/walidboulanouar/freefall) incorporated these fixes in three commits that credit `yutianjiang39` as a co-author. Some of the original PRs are still open on GitHub, so the two counts overlap.
+[Freefall](https://github.com/walidboulanouar/freefall) incorporated these fixes in four commits that credit `yutianjiang39` as a co-author. Some of the original PRs are still open on GitHub, so the two counts overlap.
 
-Freefall 通过以下三个提交将修复纳入主线，均将 `yutianjiang39` 列为共同作者。部分原始 PR 在 GitHub 上仍显示为 Open，因此已采纳数与开放 PR 数有重叠。
+Freefall 通过以下四个提交将修复纳入主线，均将 `yutianjiang39` 列为共同作者。部分原始 PR 在 GitHub 上仍显示为 Open，因此已采纳数与开放 PR 数有重叠。
 
 ## [3353e62](https://github.com/walidboulanouar/freefall/commit/3353e6265c6103ae8f437257df86f4077e17bda8) · CLI & benchmarks · 命令行与基准测试
 
@@ -23,3 +23,7 @@ Freefall 通过以下三个提交将修复纳入主线，均将 `yutianjiang39` 
 - [#760](https://github.com/walidboulanouar/freefall/pull/760) Use the latest screenshot to identify what the cursor points to · 使用最新截图识别光标所指的对象。
 - [#764](https://github.com/walidboulanouar/freefall/pull/764) Include instant commands in session replays · 在会话回放中保留即时指令。
 - [#765](https://github.com/walidboulanouar/freefall/pull/765) Mark cancelled tasks as stopped when Live closes · Live 关闭时将已取消的任务标记为已停止。
+
+## [4ddb9ab](https://github.com/walidboulanouar/freefall/commit/4ddb9ab5ba59b7576f63ae4d8a7423344bd25bee) · Streaming responses · 流式响应
+
+- [#1064](https://github.com/walidboulanouar/freefall/pull/1064) Stop resending the same screenshot when a provider returns no stream events · 模型服务未返回流式事件时，停止重复发送同一张截图。[Maintainer confirmation · 维护者说明](https://github.com/walidboulanouar/freefall/pull/1064#issuecomment-7787686187)
