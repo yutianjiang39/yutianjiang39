@@ -78,10 +78,6 @@ A low-latency, multi-source copy-trading engine for Hyperliquid.
 
 ## 🌐 04 · Open Source Contributions · 开源贡献
 
-**89 contributions across 22 open-source projects** — [60 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayutianjiang39+-user%3Ayutianjiang39&type=pullrequests) and [29 fixes adopted by Freefall](https://github.com/yutianjiang39/yutianjiang39/blob/main/docs/freefall.md).
-
-**22 个开源项目，89 项贡献**，包括 60 个已合并 PR 和 Freefall 采纳的 29 项修复。
-
 | Project · 项目 | Stars | Contributions · 贡献 | Highlight · 代表贡献 |
 | --- | --- | --- | --- |
 | [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) | ![Stars](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&color=3FB8AF&labelColor=161B22&label=%E2%98%85) | [4 merged](https://github.com/nautechsystems/nautilus_trader/pulls?q=is%3Apr+author%3Ayutianjiang39+is%3Amerged) | Core trading reliability across live position reconciliation, exchange adapters, and backtesting ([#6003](https://github.com/nautechsystems/nautilus_trader/pull/6003)).<br>提升实盘仓位对账、交易所接入与回测统计的核心可靠性。 |
